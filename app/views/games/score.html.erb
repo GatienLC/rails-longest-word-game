@@ -1,0 +1,10 @@
+<h1>Result</h1>
+
+<p>Your attempt: <strong><%=@word%></strong></p>
+
+<p><%=@message%></p>
+
+<% if @score %>
+  <p>Your score: <%= @score %></p>
+<% end%>
+<%= link_to "Try another grid", root_path%>
